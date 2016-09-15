@@ -4,7 +4,7 @@ Welcome to the Parallax ELEV-8 Flight Controller Wiki! Here you'll find informat
 
 ##Available Flight Modes
 * Assisted
- * Altitude hold (with built-in baraometer, or extra PING)) ultrasonic or SF11-C Laser Rangefinder)
+ * Altitude hold (with built-in barometer, or extra PING)) ultrasonic or SF11-C Laser Rangefinder)
  * Ascent / descent rate limiting
  * Automatic leveling
  * Tilt-compensated thrust
