@@ -24,7 +24,7 @@ Welcome to the Parallax ELEV-8 Flight Controller Wiki! Here you'll find informat
 ## Included Safety Features
 * Throttle calibration uses voltage monitor to determine if battery is connected
 * Motor Speed restricted to "throttle test" value when connected to computer via USB
-* Compatible with DXe Throttle-Cut Switch. If the throttle value goes below -??%, the ELEV-8 will immediately disarm. If the throttle returns to normal values within one second, it will re-arm (so that if you accidentally hit the switch, you can quickly flip it back and recover. After that one second window, you must use the combination stick command to arm.)
+* Disarm on Low Throttle - if the throttle value goes below -??%, the ELEV-8 will immediately disarm. If the throttle returns to normal values within one second, it will re-arm (so that if you accidentally hit the switch, you can quickly flip it back and recover. After that one second window, you must use the combination stick command to arm.) This is designed to work with the throttle-cut switch on the Spektrum DXe Transmitter.
 * Idle timeout - The flight controller will automatically disarm if the throttle is ever below ??% for more than 10 seconds.
 * Throttle limiting - slightly restricts maximum input throttle to leave headroom for the motors to retain control.
 
