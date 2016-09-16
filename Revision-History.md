@@ -2,6 +2,7 @@ This page will list modified or new features and bug fixes associated with each 
 
 From v2.0.0 onwards, this project uses [Semantic Versioning](http://semver.org/) for both Firmware and Software.
 
+
 Firmware v1.0.2 - Initial Public Release - 12/18/15
 Compatible with GroundStation v1.0.2
 
