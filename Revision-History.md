@@ -1,4 +1,4 @@
-This page will list modified or new features and bug fixes associated with each release. This is not be a comprehensive list of features available in any given release.
+This page will list modified or new features and bug fixes associated with each release. This is not a comprehensive list of features available in any given release.
 
 From v2.0.0 onwards, this project uses [Semantic Versioning](http://semver.org/) for both Firmware and Software.
 
