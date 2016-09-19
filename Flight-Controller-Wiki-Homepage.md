@@ -47,3 +47,7 @@ Welcome to the Parallax ELEV-8 Flight Controller Wiki! Here you'll find informat
 * RC object updates when data received (typical 50 Hz)
 * Firmware support for PWM, S-BUS and PPM radios
 * 2 cogs (cores), approximately 8 Kb of free hub-ram and approximately 25% of CPU time in the mail flight loop available * * for user code
+
+TO Document:
+* Data Logging
+* Compass Calibration
