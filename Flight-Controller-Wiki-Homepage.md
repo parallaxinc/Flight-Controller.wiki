@@ -56,6 +56,6 @@ The installer will also load v2.0.0 of the firmware into a folder on your comput
 * Firmware support for PWM, S-BUS and PPM radios
 * 2 cogs (cores), approximately 8 Kb of free hub-ram and approximately 25% of CPU time in the mail flight loop available * * for user code
 
-TO Document:
+## Documentation Needed:
 * Data Logging
 * Compass Calibration
