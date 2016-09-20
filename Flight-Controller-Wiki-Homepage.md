@@ -2,6 +2,14 @@ UNDER CONSTRUCTION - ACCURACY NOT YET GUARANTEED
 
 Welcome to the Parallax ELEV-8 Flight Controller Wiki! Here you'll find information on the firmware (and eventually software) that accompanies the ELEV-8 Flight Controller.
 
+## To install on a Windows computer from the [GitHub Release Page](https://github.com/parallaxinc/Flight-Controller/releases/tag/2.0.0):
+
+1. Click on the _80204-Parallax-GroundStation-v2.0.0.exe_ link to download the installer.
+2. Once it has finished downloading, open/launch _80204-Parallax-GroundStation-v2.0.0.exe_. If you are prompted by Antivirus (or similar) software, select _Run Anyway_, and if prompted by Microsoft Windows User Account Control "Do you want to run this software from an unknown publisher...", select _Yes_.
+3. Follow the prompts of the _Parallax-GroundStation Setup_ program to install the software.
+
+The installer will also load v2.0.0 of the firmware into a folder on your computer, located at _Documents\ParallaxInc\Elev8-Sources\Firmware-C_, so you can skip the "Install ELEV-8 Flight Controller Firmware" instructions in Step 22 of the ELEV-8 Assembly Guide, and instead just use the Firmware in the aforementioned folder.
+
 ##Available Flight Modes
 * Assisted
  * Altitude hold (with built-in barometer, or extra PING)) ultrasonic or SF11-C Laser Rangefinder)
